@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "android": {
     "packageName": "com.woweigekuang.android",
-    "versionCode": 63,
-    "versionName": "0.3.60",
+    "versionCode": 64,
+    "versionName": "0.3.61",
     "minSdk": 26,
     "sizeBytes": 3510165,
-    "sha256": "17feda4637b914f023494512adf4f7de850437698c12a3b9390fb0f2a96078d2",
+    "sha256": "fe02317203bb2e1247fe10ee90bf737f03c18df011a1917456b675f21bcdb74a",
     "urls": [
-      "https://raw.githubusercontent.com/Alexd-star/music-island-releases/7c95aa0eb1db5166e164c0a256b81613b4545367/downloads/android-current.apk",
-      "https://api.github.com/repos/Alexd-star/music-island-releases/releases/assets/741993548",
-      "https://github.com/Alexd-star/music-island-releases/releases/download/android-v0.3.60/MusicIsland-Android-v0.3.60-acceptance.apk"
+      "https://raw.githubusercontent.com/Alexd-star/music-island-releases/dfc1abe9c1dbe26f7e19e712d4066cc90a0c9e74/downloads/android-current.apk",
+      "https://api.github.com/repos/Alexd-star/music-island-releases/releases/assets/966225560",
+      "https://github.com/Alexd-star/music-island-releases/releases/download/android-v0.3.61/MusicIsland-Android-v0.3.61-acceptance.apk"
     ],
-    "notes": "修复首页歌单重复、重启重复开场及相同歌手组合扎堆。\n新批次优先合格未展示歌单，保留候选池、展示历史与游标，晚结果不打乱已操作内容。\n更新主源断流自动续传，按钮及时响应，重启可继续下载。\n覆盖升级保留收藏、播放队列、下载记录与口味。"
+    "notes": "修复部分晚会合唱歌曲在新设备上刷新不出歌词的问题。\n切换音源后保留可用歌词来源，首次确认时长后按需自动补查。\n优化候选筛选，保持原有播放与界面体验。"
   }
 }
