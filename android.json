@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "android": {
     "packageName": "com.woweigekuang.android",
-    "versionCode": 65,
-    "versionName": "0.3.62",
+    "versionCode": 66,
+    "versionName": "0.3.63",
     "minSdk": 26,
-    "sizeBytes": 3510165,
-    "sha256": "194441a79b56e78d1ead22231ee2db4ad58c04060687ec362fc416a4a2ff4b1a",
+    "sizeBytes": 3526549,
+    "sha256": "d77cc0809920dc29088e8984417bf600dbd5688dddfd321bdc1ea9893670ed33",
     "urls": [
-      "https://raw.githubusercontent.com/Alexd-star/music-island-releases/729f9defb330f4860efa996f147e6f51cec55c97/downloads/android-current.apk",
-      "https://api.github.com/repos/Alexd-star/music-island-releases/releases/assets/975034450",
-      "https://github.com/Alexd-star/music-island-releases/releases/download/android-v0.3.62/MusicIsland-Android-v0.3.62-acceptance.apk"
+      "https://raw.githubusercontent.com/Alexd-star/music-island-releases/30ca63dc773ff81519c03b6c8d44bf66b6467070/downloads/android-current.apk",
+      "https://api.github.com/repos/Alexd-star/music-island-releases/releases/assets/982636155",
+      "https://github.com/Alexd-star/music-island-releases/releases/download/android-v0.3.63/MusicIsland-Android-v0.3.63-acceptance.apk"
     ],
-    "notes": "全屏播放页点封面即可查看歌词，歌词页点小封面可返回。\n统一播放模式、歌曲操作、队列、发现、音乐库和下载菜单的样式。\n确认弹窗、导入歌单、设置和搜索框也换成统一样式，底部面板关闭更自然。"
+    "notes": "播放页保留现有封面和歌词样式，切换时控制栏保持稳定。\n搜索、下载和设置优化按钮、列表和返回动效，并保留原列表位置。"
   }
 }
