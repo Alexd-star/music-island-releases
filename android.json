@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "android": {
     "packageName": "com.woweigekuang.android",
-    "versionCode": 67,
-    "versionName": "0.3.64",
+    "versionCode": 68,
+    "versionName": "0.3.65",
     "minSdk": 26,
-    "sizeBytes": 3510165,
-    "sha256": "7cc14f1ff3f153b58a1de5aaf5584b75ec75078330e12b569b311484bc5bdc90",
+    "sizeBytes": 3510169,
+    "sha256": "0df81189b10caff3506c719196b9f484308b5a8ec528a9c41bdea33b6f9209cd",
     "urls": [
-      "https://raw.githubusercontent.com/Alexd-star/music-island-releases/b235274f1eca8e55a2b082861b5838695c71a56e/downloads/android-current.apk",
-      "https://api.github.com/repos/Alexd-star/music-island-releases/releases/assets/983889412",
-      "https://github.com/Alexd-star/music-island-releases/releases/download/android-v0.3.64/MusicIsland-Android-v0.3.64-acceptance.apk"
+      "https://raw.githubusercontent.com/Alexd-star/music-island-releases/9efb7a2b5325a7f7130487fb70661c063e9ce251/downloads/android-current.apk",
+      "https://api.github.com/repos/Alexd-star/music-island-releases/releases/assets/984278269",
+      "https://github.com/Alexd-star/music-island-releases/releases/download/android-v0.3.65/MusicIsland-Android-v0.3.65-acceptance.apk"
     ],
-    "notes": "清除应用内按钮、列表、菜单和底部导航的黑灰按压波纹，标签直接以淡粉色标记选中。\n修复播放页返回叠影，歌词、歌单和设置子页采用短转场，保留列表位置。\n搜索历史可展开和单条删除，最近播放保留不同录音并简化批量管理。"
+    "notes": "点播和切歌优先使用已准备好的音源，慢预读不会挡住正式点播。\n播放请求使用独立通道，验证和播放可复用 HTTPS 连接。连点同一首正在加载的歌时继续播放。\n失效地址立即尝试刷新，临时网络故障保留缓冲和重试。"
   }
 }
