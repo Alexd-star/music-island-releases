@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "android": {
     "packageName": "com.woweigekuang.android",
-    "versionCode": 69,
-    "versionName": "0.3.66",
+    "versionCode": 70,
+    "versionName": "0.3.67",
     "minSdk": 26,
     "sizeBytes": 3526549,
-    "sha256": "6d7c6a9219d41685794cdcab2aea019fc8c9065a07b6b4222f9b2c37f6187cbc",
+    "sha256": "59ec4e8ae443c1cbddb1fe8f4e5f0eb9f93533dc50f5b23dd42156cd7e885282",
     "urls": [
-      "https://cdn.jsdelivr.net/gh/Alexd-star/music-island-releases@7257c44e600f1faa9e68fd64a24d6bab6b2532f6/downloads/android-current.apk",
-      "https://raw.githubusercontent.com/Alexd-star/music-island-releases/7257c44e600f1faa9e68fd64a24d6bab6b2532f6/downloads/android-current.apk",
-      "https://github.com/Alexd-star/music-island-releases/releases/download/android-v0.3.66/MusicIsland-Android-v0.3.66-acceptance.apk"
+      "https://cdn.jsdelivr.net/gh/Alexd-star/music-island-releases@eeaffb69702f69912efd628eb458f00691cdae46/downloads/android-current.apk",
+      "https://raw.githubusercontent.com/Alexd-star/music-island-releases/eeaffb69702f69912efd628eb458f00691cdae46/downloads/android-current.apk",
+      "https://github.com/Alexd-star/music-island-releases/releases/download/android-v0.3.67/MusicIsland-Android-v0.3.67-acceptance.apk"
     ],
-    "notes": "并行检查版本，新增 CDN 下载线路。弱网时自动选择较早返回有效数据的线路，暂停后可继续。\n刷新新版提醒和更新面板，清楚显示版本、包大小和下载进度。\n发现、搜索、我的切换时固定页头与底栏，内容在原位过渡。"
+    "notes": "补回底部三页、筛选标签和播放按键的短过渡，切页时保持页头、底栏与列表坐标稳定。\n播放优先尝试独立来源中已核验的同一录音。队列内已准备好的歌曲可以直接接手，过期地址会重新验证。\n修复带括号歌名、合唱署名及演唱会场次的歌词匹配。保留各版本的时间轴和身份校验。"
   }
 }
